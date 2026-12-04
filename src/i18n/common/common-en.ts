@@ -6,7 +6,7 @@ export default {
   lang: 'English',
   FOOTER: {
     ATOM_TEXT:
-      'openEuler, an open source OS incubated by the OpenAtom Foundation for digital infrastructure in server, cloud, edge, embedded scenarios, across Arm, x86, RISC-V, LoongArch, PowerPC, and SW-64 architectures.',
+      'openEuler, an open source OS incubated by the OpenAtom International Foundation for digital infrastructure in server, cloud, edge, embedded scenarios, across Arm, x86, RISC-V, LoongArch, PowerPC, and SW-64 architectures.',
     ATOM_PC: '/atom-pc.png',
     ATOM_MO: '/atom-mo.png',
     MAIL: OPENEULER_CONTACT,
